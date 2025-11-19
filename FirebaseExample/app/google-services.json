@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "730388304318",
+    "firebase_url": "https://proyecto-con-firebase-ea942-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "proyecto-con-firebase-ea942",
+    "storage_bucket": "proyecto-con-firebase-ea942.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730388304318:android:89cc0503c9070dbe7329ef",
+        "android_client_info": {
+          "package_name": "com.example.firebaseExample"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDigI9PFDZNgdTrGULbjKlkd_WiCIQmmWM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
